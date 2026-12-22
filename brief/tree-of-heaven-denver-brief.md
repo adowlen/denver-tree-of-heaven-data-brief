@@ -13,9 +13,9 @@ We overlaid 493 geocoded tree-of-heaven observations (iNaturalist + GBIF, dedupe
 - **214 (43%)** on privately owned parcels, including tax-exempt institutional land
 - **279 (57%)** on public land: streets and rights-of-way (214), government parcels (38), parks (27)
 
-![Who owns the land](charts/private_share_donut.png)
+![Who owns the land](../charts/private_share_donut.png)
 
-![Map by ownership](charts/map_by_ownership.png)
+![Map by ownership](../charts/map_by_ownership.png)
 
 **Why 43% is a floor, not the number.** iNaturalist observers record what they can see from the sidewalk — street trees, alley trees, park edges. The trees thriving on neglect behind fences and in backyards are systematically undercounted. The true private share is higher; how much higher, nobody knows, because nobody has looked. Any control strategy that only touches public land is fighting less than half the battle — probably much less.
 
@@ -23,9 +23,9 @@ We overlaid 493 geocoded tree-of-heaven observations (iNaturalist + GBIF, dedupe
 
 Reported observations rose from 24 in 2016 to 129 in 2025. Part of that is more people using iNaturalist, but the geographic footprint keeps widening: reports now span from Lincoln Park (45, the densest cluster) through City Park (28), Five Points (27), Baker, Capitol Hill, and into the suburbs.
 
-![Observations by year](charts/observations_by_year.png)
+![Observations by year](../charts/observations_by_year.png)
 
-![By neighborhood](charts/by_neighborhood.png)
+![By neighborhood](../charts/by_neighborhood.png)
 
 ## Finding 3: The city doesn't close weed complaints
 
@@ -33,9 +33,9 @@ Of 4,173 "Weeds/Vegetation Violation" 311 cases in the last 12 months, **75% wer
 
 The geography is stark. Worst performers (≥20 cases): Harvey Park **93%** open (n=407), Harvey Park South 90%, Valverde 89%, Mar Lee 87%, Athmar Park 86%, Westwood and Five Points 84%. Best: Belcaro 48%, Goldsmith 52%. The neighborhoods where complaints go to die are concentrated in southwest Denver; the neighborhoods where they get resolved are in the wealthier southeast.
 
-![311 open rate by neighborhood](charts/311_open_rate_by_neighborhood.png)
+![311 open rate by neighborhood](../charts/311_open_rate_by_neighborhood.png)
 
-![311 open rate by category](charts/311_open_rate_by_category.png)
+![311 open rate by category](../charts/311_open_rate_by_category.png)
 
 ## Finding 4: The case for a stronger listing
 
